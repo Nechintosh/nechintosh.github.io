@@ -16,12 +16,14 @@ for (const key of Object.keys(content.en)) {
 }
 let html = template.replace(/\{\{([\w]+)\}\}/g, (_, key) => {
   if (!(key in content.en)) throw new Error(`Unknown content key: ${key}`);
-  return `<span data-i18n="${key}">${content.en[key]}</span>`;
+  const value = content.en[key];
+  const tag = /^<(p|div|ul|ol)\b/i.test(value) ? 'div' : 'span';
+  return `<${tag} data-i18n="${key}">${value}</${tag}>`;
 });
 html = html.replace('/* STYLES */', styles)
-  .replace('__PORTRAIT__', `data:image/jpeg;base64,${portrait}`)
-  .replace('__RESUME_EN__', `data:application/pdf;base64,${resumeEn}`)
-  .replace('__RESUME_ZH__', `data:application/pdf;base64,${resumeZh}`)
+  .replaceAll('__PORTRAIT__', `data:image/jpeg;base64,${portrait}`)
+  .replaceAll('__RESUME_EN__', `data:application/pdf;base64,${resumeEn}`)
+  .replaceAll('__RESUME_ZH__', `data:application/pdf;base64,${resumeZh}`)
   .replace('/* CONTENT */', `const content = ${JSON.stringify(content).replace(/</g, '\\u003c')};`)
   .replace('/* APP */', app);
 await mkdir(resolve(root, 'docs'), { recursive: true });
