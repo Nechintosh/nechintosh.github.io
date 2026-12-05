@@ -96,21 +96,8 @@ export const content = {
     projWikiTag: 'Markdown · Obsidian',
     projWikiDesc: 'Public Obsidian vault organizing paper breakdowns, RL/alignment concept cards, and cross-paper syntheses.',
 
-    secNotes: 'RESEARCH NOTES',
-    notesIntro: 'Selected excerpts from my public Research Wiki. Click any title to expand or open the full note on GitHub.',
-    openOnGithub: 'Open full note on GitHub',
-
-    note1Title: 'Group Relative Policy Optimization (GRPO)',
-    note1Date: 'Concept · Apr 2026',
-    note1Body: '<p>GRPO is a PPO-style reinforcement-learning method for language models that drops the separate value model and estimates advantage from normalized relative scores within a group of sampled outputs for the same prompt.</p><ul><li>Avoids a learned critic, cutting memory and compute overhead compared with actor-critic PPO.</li><li>Aligns naturally with comparative supervision, since reward models and verifiers compare multiple candidate responses to the same question.</li><li>In DeepSeekMath, GRPO outperforms online rejection sampling fine-tuning across both in-domain and out-of-domain math benchmarks.</li></ul>',
-
-    note2Title: 'DPO as Implicit Reward Modeling',
-    note2Date: 'Synthesis · Apr 2026',
-    note2Body: '<p>DPO does not eliminate rewards so much as hide them inside the policy. Rewriting the KL-regularized RLHF optimum turns reward differences into log-probability ratios: <code>r(x, y) = β log(π(y|x) / π_ref(y|x)) + β log Z(x)</code>.</p><ul><li>Under Bradley–Terry pairwise preferences, the prompt-dependent partition term <code>Z(x)</code> cancels, enabling direct logistic policy optimization.</li><li>Open tension: mathematically clean, but tasks requiring explicit reward diagnostics, calibration, or out-of-distribution extrapolation still expose limits of implicit framing.</li></ul>',
-
-    note3Title: 'DeepSeekMath: Data, Code Init, and RL',
-    note3Date: 'Paper Note · Apr 2026',
-    note3Body: '<p>DeepSeekMath builds a strong open 7B math-reasoning model from three levers: a 120B-token web-mined multilingual math corpus, code-model initialization, and GRPO reinforcement learning.</p><ul><li>Carefully mined Common Crawl math data materially outperformed arXiv-heavy corpora on target math benchmarks.</li><li>The paper’s own analysis suggests RL mainly sharpens output distribution and selection robustness rather than inventing wholly new latent capability.</li></ul>',
+    secNotes: 'NOTES',
+    notesEmpty: 'Nothing here yet.',
   },
 
   zh: {
@@ -208,20 +195,7 @@ export const content = {
     projWikiTag: 'Markdown · Obsidian',
     projWikiDesc: '公开维护的 Obsidian 科研知识库，整理强化学习、偏好对齐概念卡片与论文精读笔记。',
 
-    secNotes: '研究笔记',
-    notesIntro: '节选自个人公开 Research Wiki，点击标题可展开摘录，或前往 GitHub 阅读完整笔记。',
-    openOnGithub: '在 GitHub 查看完整笔记',
-
-    note1Title: '组相对策略优化（GRPO）',
-    note1Date: '概念 · 2026 年 4 月',
-    note1Body: '<p>GRPO 是一种面向语言模型的 PPO 风格强化学习方法：省去独立的价值模型，在同一提示词采样的一组回答内对得分做归一化，以组内相对信号估计优势。</p><ul><li>无需训练独立的 Critic，显著降低显存与算力开销。</li><li>组内相对奖励天然匹配比较式监督，与奖励模型和验证器的工作方式契合。</li><li>在 DeepSeekMath 中优于在线拒绝采样微调，并提升域内与部分域外数学基准表现。</li></ul>',
-
-    note2Title: 'DPO 作为隐式奖励建模',
-    note2Date: '综述 · 2026 年 4 月',
-    note2Body: '<p>DPO 并非消除了奖励，而是将其隐式编码进策略本身。通过改写 KL 正则化 RLHF 最优解，奖励差化为策略对数概率比：<code>r(x, y) = β log(π(y|x) / π_ref(y|x)) + β log Z(x)</code>。</p><ul><li>在 Bradley–Terry 成对偏好模型下，配分项 <code>Z(x)</code> 相互抵消，使逻辑损失可直接优化策略。</li><li>悬而未决的张力：数学形式简洁，但在需要显式奖励诊断、校准或分布外泛化时仍有限制。</li></ul>',
-
-    note3Title: 'DeepSeekMath：数据、代码初始化与 RL',
-    note3Date: '论文笔记 · 2026 年 4 月',
-    note3Body: '<p>DeepSeekMath 通过三大杠杆构建了强劲的开源 7B 数学推理模型：120B 网页挖掘多语言数学语料、代码模型初始化与 GRPO 强化学习。</p><ul><li>精细筛选的 Common Crawl 数学语料在目标数学基准上明显优于以 arXiv 为主的语料。</li><li>论文分析表明，RL 的收益主要来自锐化输出分布与提升选择稳健性，而非凭空产生全新潜能。</li></ul>',
+    secNotes: '笔记',
+    notesEmpty: '暂未发布内容。',
   },
 };
