@@ -17,6 +17,7 @@ export const content = {
     aboutP1: 'From compiler feedback to visual histories, I’m interested in how intelligent systems use evidence to understand the world and act in it—across language-model reasoning, multimodal interaction, and 3D memory for robots.',
     aboutP2: 'I’m a Computer Science master’s student at Tsinghua University, advised by Prof. Yaqin Zhang and Prof. Yuanchun Li, and a research intern at the Institute for AI Industry Research (AIR). Previously, I studied Computer Engineering at Politecnico di Torino.',
     aboutP3: 'Beyond research, I enjoy competitive problem solving and building ML systems—from search-free chess Transformers in JAX to retrieval agents and preference-aligned inference.',
+    aboutJobs: 'I am currently looking for roles in AI research or engineering, and I am open to relocate.',
 
     downloadEn: 'Download PDF (EN)',
     downloadZh: 'Download PDF (中文)',
@@ -117,6 +118,7 @@ export const content = {
     aboutP1: '从编译器反馈到视觉历史，我关注智能系统如何利用证据理解世界并与之交互——研究涵盖大模型推理、多模态交互与机器人三维记忆。',
     aboutP2: '我目前是清华大学计算机科学硕士生（导师：张亚勤教授、李元春教授），并在清华大学智能产业研究院（AIR）担任研究实习生。本科毕业于都灵理工大学计算机工程专业。',
     aboutP3: '除科研外，我也热衷于算法竞赛与机器学习系统实践——从基于 JAX 的无搜索国际象棋 Transformer，到检索智能体与偏好对齐推理系统。',
+    aboutJobs: '目前正在寻找人工智能研究或工程方向的工作机会，接受异地或海外工作（open to relocate）。',
 
     downloadEn: '下载英文简历 (PDF)',
     downloadZh: '下载中文简历 (PDF)',
