@@ -14,9 +14,9 @@ export const content = {
     navProjects: 'PROJECTS',
     navNotes: 'NOTES',
 
-    aboutP1: 'From compiler feedback to visual histories, I’m interested in how intelligent systems use evidence to understand the world and act in it—across language-model reasoning, multimodal interaction, and 3D memory for robots.',
+    aboutP1: 'Coding agents are becoming more and more powerful. I want to work on expanding their capabilities to fields that are not using them yet, and build tools and infrastructure to make them fast and verifiable.',
     aboutP2: 'I’m a Computer Science master’s student at Tsinghua University, advised by Prof. Yaqin Zhang and Prof. Yuanchun Li, and a research intern at the Institute for AI Industry Research (AIR). Previously, I studied Computer Engineering at Politecnico di Torino.',
-    aboutP3: 'Beyond research, I enjoy competitive problem solving and building ML systems—from search-free chess Transformers in JAX to retrieval agents and preference-aligned inference.',
+    aboutP3: 'Outside of work, I’m into anime (favorite: Mobile Suit Gundam: Iron-Blooded Orphans), nature, rock climbing, and coffee.',
     aboutJobs: 'I am currently looking for roles in AI research or engineering, and I am open to relocate.',
 
     downloadEn: 'Download PDF (EN)',
@@ -49,6 +49,10 @@ export const content = {
     kegDetail: 'Collaborated with Zhipu on mathematical reasoning and test-time scaling, including adaptive Lean 4 proof-data pipelines and post-training with SFT, GRPO, and expert iteration.',
 
     secResearch: 'RESEARCH & PUBLICATIONS',
+    momentTitle: 'Can Real-Time Interaction Models Act at the Right Time?',
+    momentVenue: 'Benchmark · Under Review',
+    momentMeta: 'Introduces MomentAct, a sample- and frame-aligned benchmark of 7 task families and 316 audio, video, and audio-visual instances evaluating millisecond-level time-aware actions across Perception & Detection (PD) and Response & Interaction (RI). Evaluates 22 real-time interactive models (5-run means) against human baselines, exposing a pronounced gap in action correctness and temporal precision.',
+
     timeTitle: 'TimeColor: Flexible Reference Colorization via Temporal Concatenation',
     timeVenue: 'ICME 2026',
     timeMeta: 'Fourth author · CogVideoX-5B sketch-video colorization using arbitrary-frame, character, and background references. Team result: first-frame FVD 30.74 vs. AniDoc’s 63.44 on Sakuga-42M (lower is better).',
@@ -115,9 +119,9 @@ export const content = {
     navProjects: '项目',
     navNotes: '笔记',
 
-    aboutP1: '从编译器反馈到视觉历史，我关注智能系统如何利用证据理解世界并与之交互——研究涵盖大模型推理、多模态交互与机器人三维记忆。',
+    aboutP1: '编程智能体正变得越来越强大。我希望将它们的能力拓展到尚未广泛应用的领域，并构建工具与基础设施，让它们更快、更可验证。',
     aboutP2: '我目前是清华大学计算机科学硕士生（导师：张亚勤教授、李元春教授），并在清华大学智能产业研究院（AIR）担任研究实习生。本科毕业于都灵理工大学计算机工程专业。',
-    aboutP3: '除科研外，我也热衷于算法竞赛与机器学习系统实践——从基于 JAX 的无搜索国际象棋 Transformer，到检索智能体与偏好对齐推理系统。',
+    aboutP3: '工作之外，我喜欢动画（最喜欢《机动战士高达：铁血的奥尔芬斯》）、大自然、攀岩和咖啡。',
     aboutJobs: '目前正在寻找人工智能研究或工程方向的工作机会，接受异地或海外工作（open to relocate）。',
 
     downloadEn: '下载英文简历 (PDF)',
@@ -150,6 +154,10 @@ export const content = {
     kegDetail: '与智谱合作从事数学推理与测试时扩展（test-time scaling）研究，涵盖自适应 Lean 4 证明数据流水线构建及基于 SFT、GRPO 与专家迭代的后训练。',
 
     secResearch: '研究与论文',
+    momentTitle: 'Can Real-Time Interaction Models Act at the Right Time?',
+    momentVenue: '基准评测 · 审稿中',
+    momentMeta: '提出采样与帧级对齐的实时交互基准 MomentAct，包含 7 类任务家族、316 个音频/视频/视听评测实例，从感知检测（PD）与响应交互（RI）两个维度评估毫秒级时序精准动作。在 22 个实时交互模型（5 次运行均值）与人类基线对比中，揭示了当前模型在动作正确性与毫秒级时间精度上的显著差距。',
+
     timeTitle: 'TimeColor：基于时序拼接的灵活参考线稿视频上色',
     timeVenue: 'ICME 2026',
     timeMeta: '第四作者 · 基于 CogVideoX-5B，支持任意帧、角色与背景参考图。团队结果：Sakuga-42M 首帧参考 FVD 30.74，AniDoc 为 63.44（越低越好）。',
