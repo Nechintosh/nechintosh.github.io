@@ -94,6 +94,30 @@ try {
   if (savedLanguage && Object.hasOwn(content, savedLanguage)) setLanguage(savedLanguage);
 } catch { /* English default */ }
 
+// ── Click-to-copy WeChat ID ──────────────────────────────────────────────────
+document.querySelectorAll('[data-copy]').forEach((button) => {
+  let resetTimer = 0;
+  const defaultSpan = button.querySelector('.copy-default');
+  const doneSpan = button.querySelector('.copy-done');
+  button.addEventListener('click', () => {
+    const value = button.dataset.copy;
+    const showCopied = () => {
+      if (defaultSpan) defaultSpan.hidden = true;
+      if (doneSpan) doneSpan.hidden = false;
+      window.clearTimeout(resetTimer);
+      resetTimer = window.setTimeout(() => {
+        if (defaultSpan) defaultSpan.hidden = false;
+        if (doneSpan) doneSpan.hidden = true;
+      }, 1600);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(value).then(showCopied).catch(showCopied);
+    } else {
+      showCopied();
+    }
+  });
+});
+
 // ── Byte-exact PDF Blob downloads ────────────────────────────────────────────
 document.querySelectorAll('[data-resume]').forEach((link) => {
   try {

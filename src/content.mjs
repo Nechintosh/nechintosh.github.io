@@ -6,6 +6,8 @@ export const content = {
     name: 'Matteo Jiahao Chen',
     chineseName: '陈佳豪',
     themeToggleLabel: 'Toggle color theme',
+    wechatLabel: 'WeChat',
+    copiedLabel: 'Copied',
 
     navAbout: 'ABOUT',
     navCv: 'CV',
@@ -14,7 +16,7 @@ export const content = {
 
     aboutP1: 'From compiler feedback to visual histories, I’m interested in how intelligent systems use evidence to understand the world and act in it—across language-model reasoning, multimodal interaction, and 3D memory for robots.',
     aboutP2: 'I’m a Computer Science master’s student at Tsinghua University, advised by Prof. Yaqin Zhang and Prof. Yuanchun Li, and a research intern at the Institute for AI Industry Research (AIR). Previously, I studied Computer Engineering at Politecnico di Torino.',
-    aboutP3: 'Outside research papers, I build practical agent workflows like <a href="https://github.com/Nechintosh/dailypaper" target="_blank" rel="noopener noreferrer">dailypaper</a> and maintain a public <a href="https://github.com/Nechintosh/Notes" target="_blank" rel="noopener noreferrer">Research Wiki</a>.',
+    aboutP3: 'Beyond research, I enjoy competitive problem solving and building ML systems—from search-free chess Transformers in JAX to retrieval agents and preference-aligned inference.',
 
     downloadEn: 'Download PDF (EN)',
     downloadZh: 'Download PDF (中文)',
@@ -39,6 +41,11 @@ export const content = {
     airDates: 'Feb 2026 – present',
     airPlace: 'Tsinghua University, Beijing, China',
     airDetail: 'Working on Sparse Semantic Point Cloud (SSPC), a task-adaptive 3D memory for robotic manipulation linking point coordinates, object descriptions, and temporal histories. Built semantic point generation, task-dependent sampling, and training-data curation pipelines (ongoing; evaluation pending).',
+
+    kegRole: 'Researcher — Knowledge Engineering Group (KEG)',
+    kegDates: 'Feb 2025 – Feb 2026',
+    kegPlace: 'Tsinghua University, Beijing, China',
+    kegDetail: 'Worked on mathematical reasoning and test-time scaling, including adaptive Lean 4 proof-data pipelines and post-training with SFT, GRPO, and expert iteration.',
 
     secResearch: 'RESEARCH & PUBLICATIONS',
     timeTitle: 'TimeColor: Flexible Reference Colorization via Temporal Concatenation',
@@ -72,17 +79,9 @@ export const content = {
     langsBody: 'Italian (Native), English (IELTS 7.5), Chinese (HSK 5).',
 
     secProjects: 'SELECTED PROJECTS',
-    projDailyTitle: 'dailypaper',
-    projDailyTag: 'Python · Agents',
-    projDailyDesc: 'Cross-agent skill pack for daily paper screening, structured critical reading, Zotero sync, and Obsidian concept graphs.',
-
     projChessTitle: 'Chessformer',
     projChessTag: 'JAX · Transformers',
     projChessDesc: 'Search-free chess with Transformers trained on ChessBench data with attention & positional-encoding ablations. Smolgen: 85.30% vs. 80.41% puzzle accuracy; puzzle-estimated Elo 2148 vs. 2018.',
-
-    projAohpTitle: 'AOHP Launch Video',
-    projAohpTag: 'TypeScript · Remotion',
-    projAohpDesc: 'Programmatic Remotion launch video for AOHP (Android Open Harness Project), an agent-native open fork of Android.',
 
     projFinanceTitle: 'Financial Information Agent',
     projFinanceTag: 'RAG · SQL · Agents',
@@ -91,10 +90,6 @@ export const content = {
     projAdsTitle: 'Advertising in LLMs',
     projAdsTag: 'vLLM · LoRA · DPO',
     projAdsDesc: 'Answer-generation and ad-retrieval system using Flask/vLLM, tuned with LoRA + DPO on 641 human-labeled preferences. TRUE factual consistency: 0.735 after tuning vs. 0.731 before (no-ad baseline 0.739 across 10 datasets).',
-
-    projWikiTitle: 'Research Wiki (Notes)',
-    projWikiTag: 'Markdown · Obsidian',
-    projWikiDesc: 'Public Obsidian vault organizing paper breakdowns, RL/alignment concept cards, and cross-paper syntheses.',
 
     secNotes: 'NOTES',
     notesEmpty: 'Nothing here yet.',
@@ -105,6 +100,8 @@ export const content = {
     name: 'Matteo Jiahao Chen',
     chineseName: '陈佳豪',
     themeToggleLabel: '切换浅色或深色主题',
+    wechatLabel: '微信',
+    copiedLabel: '已复制',
 
     navAbout: '关于',
     navCv: '简历',
@@ -113,7 +110,7 @@ export const content = {
 
     aboutP1: '从编译器反馈到视觉历史，我关注智能系统如何利用证据理解世界并与之交互——研究涵盖大模型推理、多模态交互与机器人三维记忆。',
     aboutP2: '我目前是清华大学计算机科学硕士生（导师：张亚勤教授、李元春教授），并在清华大学智能产业研究院（AIR）担任研究实习生。本科毕业于都灵理工大学计算机工程专业。',
-    aboutP3: '除科研工作外，我也构建面向科研工作流的开源工具（如 <a href="https://github.com/Nechintosh/dailypaper" target="_blank" rel="noopener noreferrer">dailypaper</a>），并公开维护个人 <a href="https://github.com/Nechintosh/Notes" target="_blank" rel="noopener noreferrer">Research Wiki</a>。',
+    aboutP3: '除科研外，我也热衷于算法竞赛与机器学习系统实践——从基于 JAX 的无搜索国际象棋 Transformer，到检索智能体与偏好对齐推理系统。',
 
     downloadEn: '下载英文简历 (PDF)',
     downloadZh: '下载中文简历 (PDF)',
@@ -138,6 +135,11 @@ export const content = {
     airDates: '2026 年 2 月 – 至今',
     airPlace: '清华大学 · 北京',
     airDetail: '开展稀疏语义点云（SSPC）研究，面向机器人操作构建连接三维坐标、物体语义描述与时序历史的任务自适应三维记忆。实现了语义点生成、任务相关采样与训练数据整理流水线（数据整理进行中，评测尚未完成）。',
+
+    kegRole: '研究成员 — 知识工程实验室（KEG）',
+    kegDates: '2025 年 2 月 – 2026 年 2 月',
+    kegPlace: '清华大学 · 北京',
+    kegDetail: '从事数学推理与测试时扩展（test-time scaling）研究，涵盖自适应 Lean 4 证明数据流水线构建及基于 SFT、GRPO 与专家迭代的后训练。',
 
     secResearch: '研究与论文',
     timeTitle: 'TimeColor：基于时序拼接的灵活参考线稿视频上色',
@@ -170,18 +172,10 @@ export const content = {
     langsLabel: '语言：',
     langsBody: '意大利语（母语）、英语（IELTS 7.5）、中文（HSK 5）。',
 
-    secProjects: '开源与工程项目',
-    projDailyTitle: 'dailypaper',
-    projDailyTag: 'Python · 智能体',
-    projDailyDesc: '跨平台 AI 编码智能体论文阅读技能包：每日论文筛选、精读分析、Zotero 同步与 Obsidian 概念图谱沉淀。',
-
+    secProjects: '精选项目',
     projChessTitle: 'Chessformer',
     projChessTag: 'JAX · Transformers',
     projChessDesc: '基于 ChessBench 训练的无树搜索 Transformer 国际象棋模型与注意力消融。Smolgen 棋题准确率 85.30% 对比 80.41%；估算 Elo 2148 对比 2018。',
-
-    projAohpTitle: 'AOHP 发布视频',
-    projAohpTag: 'TypeScript · Remotion',
-    projAohpDesc: '使用 Remotion 编写的 AOHP（面向智能体的开源 Android 分支）发布视频。',
 
     projFinanceTitle: '金融信息检索智能体',
     projFinanceTag: 'RAG · SQL · 智能体',
@@ -190,10 +184,6 @@ export const content = {
     projAdsTitle: '大语言模型广告植入',
     projAdsTag: 'vLLM · LoRA · DPO',
     projAdsDesc: '基于 Flask/vLLM 的回答生成与广告检索系统，在 641 对人工偏好数据上进行 LoRA + DPO 训练。10 个 TRUE 数据集事实一致性：微调后 0.735，微调前 0.731（无广告基线 0.739）。',
-
-    projWikiTitle: '研究笔记 Wiki（Notes）',
-    projWikiTag: 'Markdown · Obsidian',
-    projWikiDesc: '公开维护的 Obsidian 科研知识库，整理强化学习、偏好对齐概念卡片与论文精读笔记。',
 
     secNotes: '笔记',
     notesEmpty: '暂未发布内容。',
