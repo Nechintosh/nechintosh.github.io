@@ -8,6 +8,10 @@
   --line: #d4d4d8;
   --pill-hover: #ececef;
   --code-bg: #ededf0;
+  --status-bg: #edf7f1;
+  --status-border: #b7dfc7;
+  --status-ink: #14532d;
+  --status-dot: #16a34a;
   --mono: 'Geist Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'PingFang SC', 'Noto Sans CJK SC', monospace;
 }
 
@@ -20,6 +24,10 @@
   --line: #2a2a2e;
   --pill-hover: #1d1d20;
   --code-bg: #1c1c20;
+  --status-bg: #13221a;
+  --status-border: #234a34;
+  --status-ink: #b7ebc9;
+  --status-dot: #4ade80;
 }
 
 * { box-sizing: border-box; }
@@ -179,6 +187,27 @@ h1 {
 
 .tab-panel[hidden] { display: none; }
 .no-js .tab-panel[hidden] { display: block; margin-top: 48px; }
+
+.availability-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 14px;
+  margin-bottom: 24px;
+  border-radius: 999px;
+  background: var(--status-bg);
+  border: 1px solid var(--status-border);
+  color: var(--status-ink);
+  font-size: 13px;
+  line-height: 1.45;
+}
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--status-dot);
+  flex-shrink: 0;
+}
 
 /* ABOUT — exact 2-column prose + portrait layout */
 .about-grid {

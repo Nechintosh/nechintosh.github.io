@@ -17,7 +17,7 @@ export const content = {
     aboutP1: 'Coding agents are becoming more and more powerful. I want to work on expanding their capabilities to fields that are not using them yet, and build tools and infrastructure to make them fast and verifiable.',
     aboutP2: 'I’m a Computer Science master’s student at Tsinghua University, advised by Prof. Yaqin Zhang and Prof. Yuanchun Li, and a research intern at the Institute for AI Industry Research (AIR). Previously, I studied Computer Engineering at Politecnico di Torino.',
     aboutP3: 'Outside of work, I’m into anime (favorite: Mobile Suit Gundam: Iron-Blooded Orphans), nature, rock climbing, and coffee.',
-    aboutJobs: 'I am currently looking for roles in AI research or engineering, and I am open to relocate.',
+    aboutJobs: 'Looking for AI research or engineering roles · Open to relocate',
 
     downloadEn: 'Download PDF (EN)',
     downloadZh: 'Download PDF (中文)',
@@ -122,7 +122,7 @@ export const content = {
     aboutP1: '编程智能体正变得越来越强大。我希望将它们的能力拓展到尚未广泛应用的领域，并构建工具与基础设施，让它们更快、更可验证。',
     aboutP2: '我目前是清华大学计算机科学硕士生（导师：张亚勤教授、李元春教授），并在清华大学智能产业研究院（AIR）担任研究实习生。本科毕业于都灵理工大学计算机工程专业。',
     aboutP3: '工作之外，我喜欢动画（最喜欢《机动战士高达：铁血的奥尔芬斯》）、大自然、攀岩和咖啡。',
-    aboutJobs: '目前正在寻找人工智能研究或工程方向的工作机会，接受异地或海外工作（open to relocate）。',
+    aboutJobs: '正在寻找 AI 研究或工程方向工作机会 · 支持异地/海外工作（Open to relocate）',
 
     downloadEn: '下载英文简历 (PDF)',
     downloadZh: '下载中文简历 (PDF)',
